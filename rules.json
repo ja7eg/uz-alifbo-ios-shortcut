@@ -1,0 +1,89 @@
+{
+  "standard": "OʻRQ-1184",
+  "effective_from": "2027-04-22",
+  "apostrophes": [
+    "'",
+    "‘",
+    "’",
+    "ʻ",
+    "ʼ",
+    "`",
+    "′"
+  ],
+  "eski_to_yangi": [
+    {
+      "from": "O[apostrophe]",
+      "to": "Ö"
+    },
+    {
+      "from": "o[apostrophe]",
+      "to": "ö"
+    },
+    {
+      "from": "G[apostrophe]",
+      "to": "Ğ"
+    },
+    {
+      "from": "g[apostrophe]",
+      "to": "ğ"
+    },
+    {
+      "from": "SH",
+      "to": "Ş"
+    },
+    {
+      "from": "Sh",
+      "to": "Ş"
+    },
+    {
+      "from": "sh",
+      "to": "ş"
+    },
+    {
+      "from": "CH",
+      "to": "Ç"
+    },
+    {
+      "from": "Ch",
+      "to": "Ç"
+    },
+    {
+      "from": "ch",
+      "to": "ç"
+    }
+  ],
+  "yangi_to_eski": [
+    {
+      "from": "Ö",
+      "to": "Oʻ"
+    },
+    {
+      "from": "ö",
+      "to": "oʻ"
+    },
+    {
+      "from": "Ğ",
+      "to": "Gʻ"
+    },
+    {
+      "from": "ğ",
+      "to": "gʻ"
+    },
+    {
+      "from": "Ş",
+      "to": "Sh / SH"
+    },
+    {
+      "from": "ş",
+      "to": "sh"
+    },
+    {
+      "from": "Ç",
+      "to": "Ch / CH"
+    },
+    {
+      "from": "ç",
+      "to": "ch"
+    }
+  ]
+}
